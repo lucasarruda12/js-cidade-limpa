@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://b4opv52pyjcq8"]
+
+[ext_resource type="Script" uid="uid://c63uosgfvbs7p" path="res://piece.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://c247h2tfdlafd" path="res://slot.tscn" id="2_h2yge"]
+
+[node name="Main" type="Control" unique_id=1633847937]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = 1.0
+offset_right = -5.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Slot2" parent="." unique_id=34465638 instance=ExtResource("2_h2yge")]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 86.0
+offset_right = 146.0
+offset_bottom = 126.0
+
+[node name="Slot" parent="." unique_id=2082522258 instance=ExtResource("2_h2yge")]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 85.0
+offset_right = 47.0
+offset_bottom = 125.0
+
+[node name="Slot3" parent="." unique_id=598219268 instance=ExtResource("2_h2yge")]
+layout_mode = 0
+offset_left = 108.0
+offset_right = 148.0
+color = Color(0.2520276, 0.25202766, 0.25202763, 1)
+
+[node name="Piece" type="ColorRect" parent="." unique_id=81416078]
+layout_mode = 0
+offset_left = 220.0
+offset_top = 25.0
+offset_right = 260.0
+offset_bottom = 65.0
+color = Color(0, 1, 1, 1)
+script = ExtResource("1_0xm2m")
